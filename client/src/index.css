@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-purple: #a855f7;
+  --color-neon-blue: #3b82f6;
+  --color-neon-green: #22c55e;
+  --color-dark-bg: #0f172a;
+}
+
+body {
+  @apply bg-slate-900 text-white font-sans;
+}
+
+/* Custom Utilities for Neon Effects */
+.text-neon-purple {
+  color: var(--color-neon-purple);
+  text-shadow: 0 0 10px rgba(168, 85, 247, 0.5);
+}
+
+.text-neon-blue {
+  color: var(--color-neon-blue);
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+}
+
+.border-neon-purple {
+  border-color: var(--color-neon-purple);
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.3);
+}
+
+/* Quill Overrides for Dark Mode */
+.ql-toolbar {
+  background-color: #1e293b;
+  border-color: #334155 !important;
+  color: white;
+}
+.ql-container {
+  border-color: #334155 !important;
+  color: white;
+  min-height: 300px;
+}
+.ql-stroke {
+  stroke: white !important;
+}
+.ql-picker {
+  color: white !important;
+}
